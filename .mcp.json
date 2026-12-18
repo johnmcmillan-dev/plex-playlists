@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "plex": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--quiet",
+        "--python",
+        "3.12",
+        "--with",
+        "mcp>=2.3,<3",
+        "--with",
+        "plexapi>=4.15",
+        "--with",
+        "python-dotenv",
+        "--with",
+        "requests",
+        "${CLAUDE_PLUGIN_ROOT}/src/run.py"
+      ]
+    }
+  }
+}

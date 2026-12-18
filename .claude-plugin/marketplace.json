@@ -1,0 +1,14 @@
+{
+  "name": "plex-playlists",
+  "description": "Plex music playlist builder for Claude",
+  "owner": {
+    "name": "John McMillan"
+  },
+  "plugins": [
+    {
+      "name": "plex-playlists",
+      "source": "./",
+      "description": "Build Plex music playlists from your own library and play history, and save them to Plexamp."
+    }
+  ]
+}

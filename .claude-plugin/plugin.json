@@ -1,0 +1,11 @@
+{
+  "name": "plex-playlists",
+  "version": "0.1.0",
+  "description": "Build Plex music playlists from your own library and play history, and save them to Plexamp.",
+  "author": {
+    "name": "John McMillan"
+  },
+  "repository": "https://github.com/johnmcmillan-dev/plex-playlists",
+  "license": "MIT",
+  "keywords": ["plex", "plexamp", "playlists", "music", "mcp"]
+}

@@ -1,0 +1,25 @@
+[project]
+name = "plex-playlists"
+version = "0.1.0"
+description = "Claude plugin / MCP server that builds Plex music playlists from your library and play history"
+license = "MIT"
+readme = "README.md"
+authors = [{ name = "John McMillan" }]
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "plexapi>=4.15", "python-dotenv>=1.0", "requests>=2.31"]
+
+[project.scripts]
+plex-playlists = "plex_playlists.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/plex_playlists"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
